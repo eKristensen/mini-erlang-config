@@ -1,9 +1,9 @@
 -module(gen_server_plus).
 -behavior(gen_server).
 
-% By Emil Kristensen, ITU 2024
+% By Emil Kristensen, ITU 2024-2026
 
-% Version 1.2
+% Version 1.2.1
 
 % IMPORTANT: This code intentionally introduces memory leaks.
 % Proof of Concept code only! NOT READY FOR PRODUCTION!
